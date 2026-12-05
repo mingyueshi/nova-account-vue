@@ -10,8 +10,8 @@
   },
   "dependencies": {
     "nova-account": "file:../../../nova-account-0.1.0-dev.2.tgz",
-    "nuxt": "4.6.4",
-    "vue": "3.5.45"
+    "nuxt": "4.7.1",
+    "vue": "3.5.46"
   },
   "devDependencies": {
     "typescript": "5.9.3",
